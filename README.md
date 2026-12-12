@@ -1,7 +1,7 @@
 ```text
-guest@github:~$ cowsay -f roushan "Hi, I'm Roushan Raj — AI/ML, Backend & Robotics Engineer."
+github@github:~$ cowsay -f roushan "Hi, I'm Roushan"
  ___________________________________________________________
-< Hi, I'm Roushan Raj — AI/ML, Backend & Robotics Engineer. >
+< Hi, I'm Roushan >
  -----------------------------------------------------------
                         \
                          \
@@ -43,23 +43,21 @@ guest@github:~$ _
 
 ### Overview
 
-Computer Science undergraduate at **BIT Sindri** working across **AI/ML systems**, **backend engineering**, **computer vision**, and **autonomous robotics**. Currently an **AI Intern at [MAYA Data Privacy](https://www.mayadataprivacy.com/)**.
+Computer Science undergraduate working across **AI/ML systems**, **backend engineering**, **computer vision**, and **autonomous robotics**. Currently an **AI Intern at [MAYA Data Privacy](https://www.mayadataprivacy.com/)**.
 
-I build production software at the intersection of machine learning and systems engineering — privacy-preserving PII/document pipelines, ClickHouse analytics & release infrastructure, CPU-constrained UAV trackers, unidirectional industrial transfer suites, and ROS 2 autonomy packages.
+I build production software at the intersection of machine learning and systems engineering. I have worked on privacy-preserving PII/document pipelines, ClickHouse analytics & release infrastructure, CPU-constrained UAV trackers, unidirectional industrial data transfer suites, and ROS 2 autonomy packages.
 
 ---
 
-### Experience & Open Source
+### Experience
 
 | Organization | Role | Period | Engineering Scope |
 |---|---|---|---|
 | <a href="https://www.mayadataprivacy.com/"><img src="https://avatars.githubusercontent.com/u/110292906?s=28&v=4" width="22" height="22" align="absmiddle" alt="MAYA Data Privacy" /></a>&nbsp; [**MAYA Data Privacy**](https://www.mayadataprivacy.com/) | **AI Intern** | Oct 2026 – Present | Enterprise AI privacy pipelines: Aadhaar/PAN PII detection & anonymization, OCR/scanned-PDF redaction, AES-GCM mapping encryption, token-usage billing metrics, and LLM backend refactoring. |
-| <a href="https://codemate.ai"><img src="https://avatars.githubusercontent.com/u/126008909?s=28&v=4" width="22" height="22" align="absmiddle" alt="CodeMate AI" /></a>&nbsp; [**CodeMate AI**](https://codemate.ai) | **AI & Backend Intern** | Aug 2026 – Oct 2026 | Engineered an end-to-end ClickHouse telemetry & analytics pipeline (11 real-time Build metrics, timeline/summary APIs, batch migration) and re-architected the Release Center across storage, backend, and frontend (18-cell multi-environment × multi-platform release matrix, JWT auth migration, idempotent file registry, atomic tombstone fencing, and CI). |
-| <a href="https://www.mobility.siemens.com/"><img src="https://avatars.githubusercontent.com/u/624020?s=28&v=4" width="22" height="22" align="absmiddle" alt="Siemens Mobility" /></a>&nbsp; [**Siemens Mobility (SRAPL)**](https://www.mobility.siemens.com/) | **Software Engineering Intern** | May 2026 – Jul 2026 | Built a unidirectional data diode transfer suite supporting 5 modes (File, Serial, Stream, Modbus, MQTT) across UDP/gRPC with zero return-channel exposure, 1-minute automated setup, and hardware-locked HMAC-SHA256 multi-tier licensing. |
+| <a href="https://codemate.ai"><img src="https://avatars.githubusercontent.com/u/126008909?s=28&v=4" width="22" height="22" align="absmiddle" alt="CodeMate AI" /></a>&nbsp; [**CodeMate AI**](https://codemate.ai) | **AI & Backend Intern** | Aug 2026 – Oct 2026 | Engineered an end-to-end telemetry & analytics pipeline and re-architected the Release Center platform comprising of multi-platform release matrix, JWT auth migration, idempotent file registry, and CI). |
+| <a href="https://www.mobility.siemens.com/"><img src="https://avatars.githubusercontent.com/u/624020?s=28&v=4" width="22" height="22" align="absmiddle" alt="Siemens Mobility" /></a>&nbsp; [**Siemens Mobility (SRAPL)**](https://www.mobility.siemens.com/) | **Software Engineering Intern** | May 2026 – Jul 2026 | Built a unidirectional data diode transfer suite supporting 5 modes (File, Serial, Stream, Modbus, MQTT) across UDP/gRPC with zero return-channel exposure, and hardware-locked HMAC-SHA256 multi-tier licensing. |
 | <a href="https://www.sindriai.com"><img src="https://avatars.githubusercontent.com/u/193526960?s=28&v=4" width="22" height="22" align="absmiddle" alt="SindriAI Technologies" /></a>&nbsp; [**SindriAI Technologies**](https://www.sindriai.com) | **AI/ML Research Intern** | Nov 2025 – Feb 2026 | Built a PyMuPDF + YOLO segmentation PDF-to-JSON textbook extraction pipeline, RAG workflows, and fine-tuned Whisper Tiny for Hindi speech-to-text integrated with Gemma 3. |
 | <a href="https://fossee.in"><img src="https://avatars.githubusercontent.com/u/703487?s=28&v=4" width="22" height="22" align="absmiddle" alt="FOSSEE, IIT Bombay" /></a>&nbsp; [**FOSSEE, IIT Bombay**](https://fossee.in) | **Python Developer** | May 2025 – Feb 2026 | Summer Fellow & Semester-Long Intern on [**Osdag**](https://osdag.fossee.in/) (12+ merged PRs): automated PyLaTeX design reports across steel connection modules (10% faster generation, 15% fewer system errors). |
-
-**Open Source & Campus Contributions:** Merged PRs to [**PrivGPT-Studio**](https://github.com/Rucha-Ambaliya/PrivGPT-Studio) (Elite Coders Winter of Code) and <a href="https://github.com/arc-bitsindri"><img src="https://avatars.githubusercontent.com/u/363676683?s=24&v=4" width="18" height="18" align="absmiddle" alt="ARC BIT Sindri" /></a> [**ARC BIT Sindri**](https://github.com/arc-bitsindri/arc-bitsindri.github.io) (Robotics & Aero Club).
 
 ---
 
