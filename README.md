@@ -34,11 +34,6 @@ guest@github:~$ _
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=AI+%26+Machine+Learning+Systems;Backend+Engineering+%26+MLOps;Computer+Vision+%26+Real-Time+Inference;Autonomous+Robotics+%26+ROS+2" alt="Core Engineering Domains" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/roushan-raj-cmd007"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-roushan--raj--cmd007-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:roushanraj6641@gmail.com"><img src="https://img.shields.io/badge/Email-roushanraj6641%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
-</p>
-
 ---
 
 ### Overview
