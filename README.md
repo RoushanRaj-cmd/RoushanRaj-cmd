@@ -63,10 +63,10 @@ I build production software at the intersection of machine learning and systems 
 
 ### Recognition
 
-- **All India Rank 2** — DRDO Dare to Dream 5.0 Innovation Contest (*ECCRS*)
+- **DRDO Dare to Dream 5.0 Innovation Contest** — All India Rank 2 
 - **Amazon ML Summer School 2026** — Selected among 134,000+ applicants nationwide
-- **ISRO Robotics Challenge – URSC 2024 (IRoC-U)** — Top 20 Finalists / Quals 2 out of 500+ teams (Team Aadishakti, BIT Sindri)
-- **IN-SPACe Model Rocketry India 2024–25 (ASI / IN-SPACe / ISRO)** — Grand Finale participant (1 kg payload, 1 km apogee & recovery; Team Aadishakti)
+- **ISRO Robotics Challenge – URSC 2024 (IRoC-U)** — Top 20 Finalists out of 500+ teams (Team Aadishakti, BIT Sindri)
+- **IN-SPACe Model Rocketry Competition 2024–25 (ASI,ISRO)** — National Finalist (Team Aadishakti, BIT Sindri)
 - **OpenCV University Bootcamp** — Certificate of Excellence (100% score)
 - **Siemens SITRAIN Digital Industry Academy** — Basic Mechatronics (Electrical drives, electro-pneumatic & hydraulic control circuits, digital fundamentals & PLCs)
 
